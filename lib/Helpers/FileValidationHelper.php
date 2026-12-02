@@ -137,7 +137,7 @@ class FileValidationHelper
     /**
      * Validates the actual MIME-Type of a file
      */
-    private static function validateActualMimeType($filePath, array $allowedMimes = null): bool 
+    private static function validateActualMimeType($filePath, ?array $allowedMimes = null): bool
     {
         if (function_exists('finfo_open')) {
             $finfo = finfo_open(FILEINFO_MIME_TYPE);

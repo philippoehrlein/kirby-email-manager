@@ -1,7 +1,7 @@
 # Kirby Email Manager
 
 ![License](https://img.shields.io/badge/License-Proprietary-green)
-![Version](https://img.shields.io/badge/Version-2.0.0-blue)
+![Version](https://img.shields.io/badge/Version-2.0.1-blue)
 ![Kirby](https://img.shields.io/badge/Kirby-6-black)
 
 The **Email Manager** is a powerful plugin for [Kirby CMS](https://getkirby.com/) that simplifies email form creation and management. Designed for developers, it ensures a seamless experience while giving CMS users the flexibility to adapt content dynamically.

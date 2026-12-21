@@ -4,6 +4,11 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [2.0.2] - 2026-12-21
+
+### Changed
+- Removed the required dependency on Kirby CLI 1.x. Projects can now install Kirby CLI 2.x independently. The bundled template commands continue to use Symfony Console.
+
 ## [2.0.1] - 2026-12-02
 
 ### Fixed

@@ -2,7 +2,7 @@
   "name": "philippoehrlein/kirby-email-manager",
   "description": "A Kirby plugin for managing email templates",
   "type": "kirby-plugin",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "license": "proprietary",
   "homepage": "https://email-manager.philippoehrlein.de",
   "support": {
@@ -20,8 +20,7 @@
   "require": {
     "php": ">=8.3.0",
     "getkirby/composer-installer": "^1.2",
-    "symfony/console": "^7.2",
-    "getkirby/cli": "^1.0"
+    "symfony/console": "^7.2"
   },
   "require-dev": {
     "getkirby/cms": "^6.0",

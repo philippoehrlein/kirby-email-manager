@@ -8,6 +8,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ### Changed
 - Removed the required dependency on Kirby CLI 1.x. Projects can now install Kirby CLI 2.x independently. The bundled template commands continue to use Symfony Console.
+- The template commands now use the site Composer autoloader when the plugin has no local vendor directory.
 
 ## [2.0.1] - 2026-12-02
 

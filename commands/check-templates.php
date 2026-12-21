@@ -1,5 +1,6 @@
 <?php
-require __DIR__ . '/../vendor/autoload.php';
+$autoload = dirname(__DIR__) . '/vendor/autoload.php';
+require_once is_file($autoload) ? $autoload : dirname(__DIR__, 4) . '/vendor/autoload.php';
 
 use KirbyEmailManager\CLI\TemplateChecker;
 use Symfony\Component\Console\Output\ConsoleOutput;
